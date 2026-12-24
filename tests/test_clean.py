@@ -21,7 +21,7 @@ from loanrisk.clean import (
 )
 
 INCOMING = Path(__file__).parent / "data" / "incoming_batch.csv"
-EXPECTED_ROWS = 14  # TODO: replace with your number from `lab variant`
+EXPECTED_ROWS = 17  # TODO: replace with your number from `lab variant`
 
 
 @pytest.fixture
